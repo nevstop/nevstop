@@ -21,11 +21,11 @@
 ### 👋 Hi, I'm **NEVSTOP**
 
 <!-- VIPM_INLINE_START -->
-> 🔧 LabVIEW 开发者：[VIPM](https://www.vipm.io/publisher/nevstop/): 16 packages, 51,495 installs, 76 stars<br>
-> 📈 昨日新增 installs: +55；本月新增 installs: +1,871
-<!-- vipm-last-update: 2026-12-01 -->
-<!-- vipm-yesterday-delta: installs=55, stars=0 -->
-<!-- vipm-month-start: 2026-11, installs=49624, stars=76 -->
+> 🔧 LabVIEW 开发者：[VIPM](https://www.vipm.io/publisher/nevstop/): 16 packages, 51,546 installs, 76 stars<br>
+> 📈 昨日新增 installs: +51
+<!-- vipm-last-update: 2026-12-02 -->
+<!-- vipm-yesterday-delta: installs=51, stars=0 -->
+<!-- vipm-month-start: 2026-12, installs=51546, stars=76 -->
 <!-- VIPM_INLINE_END -->
 
 [![知乎](https://img.shields.io/badge/知乎-CSM专栏-0084FF?logo=zhihu&logoColor=white)](https://www.zhihu.com/column/c_1681072169147342848)&emsp;
@@ -41,9 +41,9 @@
 <pre style="display:inline-block;margin:0;text-align:left;font-family:'Cascadia Mono','Consolas','Menlo','Monaco',monospace;line-height:1.2;">
 Most Used Language (all owned repos)
 
-LabVIEW     █████████████░░░░░   69.7%
+LabVIEW     █████████████░░░░░   69.6%
 TypeScript  ██░░░░░░░░░░░░░░░░    9.9%
-JavaScript  ██░░░░░░░░░░░░░░░░    8.7%
+JavaScript  ██░░░░░░░░░░░░░░░░    8.9%
 Python      █░░░░░░░░░░░░░░░░░    6.7%
 C           ░░░░░░░░░░░░░░░░░░    1.6%
 HTML        ░░░░░░░░░░░░░░░░░░    1.1%
@@ -55,7 +55,7 @@ VBScript    ░░░░░░░░░░░░░░░░░░    0.5%
 ---
 
 <sub><!-- UPDATE_TIME_START -->
-🕐 最近更新: 2026-12-01 01:15 (北京时间)
+🕐 最近更新: 2026-12-02 01:20 (北京时间)
 <!-- UPDATE_TIME_END --></sub>
 
 </div>
