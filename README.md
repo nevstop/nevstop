@@ -2,20 +2,20 @@
 
 <!-- CAT_START -->
 <pre style="display:inline-block;margin:0;text-align:left;font-family:'Cascadia Mono','Consolas','Menlo','Monaco',monospace;line-height:1.2;">
- 2️⃣0️⃣2️⃣6️⃣➖1️⃣2️⃣➖0️⃣2️⃣   ☁️
+ 2️⃣0️⃣2️⃣6️⃣➖1️⃣2️⃣➖0️⃣3️⃣   ☁️
 
- /\🎩/\ 
-( ^.^ )
- \ <~ 🐍
+ /\🎩/\               /\_/\ 
+( 👽 )               ( *.* )
+ \ <~ JavaScript     / 🔍   
 🐙："Multi-branch"
 
-✨ 活力模式 | 昨天提交了 8 个 commit
-📌 关闭了 2 个 Issue
-🧩 连续提交 25 天 | 活跃节奏 ☁️
-📅 日历爪印: ••••••••••••••+11
-📊 本周提交 [███████░░░░░] 56/100
+👊 干劲模式 | 昨天提交了 13 个 commit
+📌 关闭了 9 个 Issue
+🧩 连续提交 26 天 | 活跃节奏 ☁️
+📅 日历爪印: ••••••••••••••+12
+📊 本周提交 [█████████░░░] 78/100
 </pre>
-<!-- Yesterday Stats (昨日数据统计): date=2026-12-01, commits=8, closed PRs=0, closed issues=2, PR authors (PR提交者)=ChenTuo2026, nevstop, issue authors (issue提交者)=ChenTuo2026, nevstop, hourly={}, streak=25, hat=🎩, streakPaw=••••••••••••••+11, week=56/100, weekBar=███████░░░░░, hand=🐍, rhythm=☁️, roleFlags=[discussion_cat=false, fork_cat=false, merge_cat=false, review_cat=false, star_cat=false, wiki_cat=false], animalFlags=[bee=false, fox=false, mouse=false, octopus=true, penguin=false], easter=[alien_cat=false, birthday_cake_cat=false, ghost_cat=false, midnight_cat=false, milestone_cat=false, ninja_cat=false, party_cat=false] -->
+<!-- Yesterday Stats (昨日数据统计): date=2026-12-02, commits=13, closed PRs=0, closed issues=9, PR authors (PR提交者)=ChenTuo2026, nevstop, issue authors (issue提交者)=ChenTuo2026, hourly={}, streak=26, hat=🎩, streakPaw=••••••••••••••+12, week=78/100, weekBar=█████████░░░, hand=JavaScript, rhythm=☁️, roleFlags=[discussion_cat=false, fork_cat=false, merge_cat=false, review_cat=true, star_cat=false, wiki_cat=false], animalFlags=[bee=false, fox=false, mouse=false, octopus=true, penguin=false], easter=[alien_cat=true, birthday_cake_cat=false, ghost_cat=false, midnight_cat=false, milestone_cat=false, ninja_cat=true, party_cat=false] -->
 <!-- CAT_END -->
 
 ### 👋 Hi, I'm **NEVSTOP**
