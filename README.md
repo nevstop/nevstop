@@ -20,10 +20,10 @@
 ### 👋 Hi, I'm **NEVSTOP**
 
 <!-- VIPM_INLINE_START -->
-> 🔧 LabVIEW 开发者：[VIPM](https://www.vipm.io/publisher/nevstop/): 16 packages, 52,244 installs, 76 stars<br>
-> 📈 昨日新增 installs: +40；本月新增 installs: +698
-<!-- vipm-last-update: 2026-12-13 -->
-<!-- vipm-yesterday-delta: installs=40, stars=0 -->
+> 🔧 LabVIEW 开发者：[VIPM](https://www.vipm.io/publisher/nevstop/): 16 packages, 52,288 installs, 76 stars<br>
+> 📈 昨日新增 installs: +44；本月新增 installs: +742
+<!-- vipm-last-update: 2026-12-14 -->
+<!-- vipm-yesterday-delta: installs=44, stars=0 -->
 <!-- vipm-month-start: 2026-12, installs=51546, stars=76 -->
 <!-- VIPM_INLINE_END -->
 
@@ -54,7 +54,7 @@ VBScript    ░░░░░░░░░░░░░░░░░░    0.5%
 ---
 
 <sub><!-- UPDATE_TIME_START -->
-🕐 最近更新: 2026-12-13 01:15 (北京时间)
+🕐 最近更新: 2026-12-14 01:15 (北京时间)
 <!-- UPDATE_TIME_END --></sub>
 
 </div>
